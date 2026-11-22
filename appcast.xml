@@ -4,6 +4,15 @@
     <title>Gewalteinsatz</title>
     <!-- ITEMS -->
     <item>
+      <title>Version 2.2.1</title>
+      <pubDate>Sun, 22 Nov 2026 15:46:28 +0100</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Alle Texte sagen jetzt „MacLeo Gewalteinsatz“, auch im Einrichtungsassistenten – passend zum Namen in den Systemeinstellungen</li></ul>]]></description>
+      <enclosure url="https://github.com/Leololololo/gewalteinsatz-releases/releases/download/v2.2.1/Gewalteinsatz-2.2.1.dmg" type="application/octet-stream" sparkle:edSignature="G2NydBJ1V/URpl8dsngd0s4Z2SylHvvVxH5SyuMC+sMvP4PD7kacvHv7tDR7hUze16ZwEFAnFibxlAb/WnZ2Dg==" length="4247910"/>
+    </item>
+    <item>
       <title>Version 2.2.0</title>
       <pubDate>Tue, 27 Oct 2026 20:46:51 +0100</pubDate>
       <sparkle:version>10</sparkle:version>
